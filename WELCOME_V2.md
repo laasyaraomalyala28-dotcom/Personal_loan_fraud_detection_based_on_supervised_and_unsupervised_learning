@@ -98,7 +98,7 @@ Your Loan Fraud Detection System has been **completely optimized** with **20+ im
 
 ### Step 1: Start App
 ```bash
-streamlit run app/streamlit_app.py
+python -m streamlit run app/streamlit_app.py
 ```
 
 ### Step 2: Train Model (First Time)

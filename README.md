@@ -158,7 +158,7 @@ python -c "import streamlit; import sklearn; import shap; print('All dependencie
 
 ```bash
 # Make sure virtual environment is activated
-streamlit run app/streamlit_app.py
+python -m streamlit run app/streamlit_app.py
 ```
 
 The application will open in your default web browser at `http://localhost:8501`
